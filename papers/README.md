@@ -8,8 +8,8 @@ This archive indexes literature notes in the repository by research field and pu
 
 | Metric | Count |
 | :--- | :---: |
-| Total papers added | 2 |
-| Completed | 2 |
+| Total papers added | 3 |
+| Completed | 3 |
 | In progress | 0 |
 | Draft | 0 |
 | Not started | 0 |
@@ -23,18 +23,19 @@ This archive indexes literature notes in the repository by research field and pu
 | [Synthetic Biology](synthetic-biology/README.md) | 1 | `papers/synthetic-biology/` |
 | [Bioinformatics](bioinformatics/README.md) | 1 | `papers/bioinformatics/` |
 | [Genomics](genomics/README.md) | 0 | `papers/genomics/` |
-| [Machine Learning](machine-learning/README.md) | 0 | `papers/machine-learning/` |
+| [Machine Learning](machine-learning/README.md) | 1 | `papers/machine-learning/` |
 
 ### Reading activity by month
 
 | Month | Dated entries | Completed |
 | :--- | :---: | :---: |
-| `2026-11` | 2 | 2 |
+| `2026-11` | 3 | 3 |
 
 ## Chronological index (newest first)
 
 | Year | Title | Authors | Journal | Field | Status | Date read |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2025 | [Inferring protein from transcript abundances using convolutional neural networks](machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md) | Schwehn & Falter-Braun | BioData Mining | Machine Learning | `Completed` | 2026-11-29 |
 | 2025 | [Site-specific DNA insertion into the human genome with engineered recombinases](synthetic-biology/2025-fanton-engineered-recombinases.md) | Fanton et al. | Nature Biotechnology | Synthetic Biology | `Completed` | 2026-11-28 |
 | 2018 | [Deep learning improves prediction of CRISPR–Cpf1 guide RNA activity](bioinformatics/2018-kim-deep-learning-crispr-cpf1.md) | Kim et al. | Nature Biotechnology | Bioinformatics | `Completed` | 2026-11-27 |
 
@@ -62,4 +63,4 @@ No notes in this category yet.
 
 ### [Machine Learning](machine-learning/README.md)
 
-No notes in this category yet.
+- [Inferring protein from transcript abundances using convolutional neural networks](machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md), Schwehn & Falter-Braun (2025), `Completed`

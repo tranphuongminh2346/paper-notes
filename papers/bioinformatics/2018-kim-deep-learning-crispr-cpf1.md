@@ -160,6 +160,7 @@ Exploring these questions could make model predictions easier to interpret biolo
 
 ## 11. Related Papers
 
+- [Inferring protein from transcript abundances using convolutional neural networks](../machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md) (Schwehn & Falter-Braun, 2025): applies CNNs to nucleotide and protein sequences across tissues to model protein-to-mRNA relationships.
 - [Site-specific DNA insertion into the human genome with engineered recombinases](../synthetic-biology/2025-fanton-engineered-recombinases.md) (Fanton et al., 2025): contrasts combinatorial protein engineering and regularised linear modelling with deep CNN sequence prediction here.
 
 ## 12. Code and Reproduction

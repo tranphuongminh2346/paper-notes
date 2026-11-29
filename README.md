@@ -18,6 +18,7 @@ My reading focuses on molecular and synthetic biology, especially CRISPR-Cas9 an
 
 | Paper | Authors | Year | Field | Reading status |
 | :--- | :--- | :---: | :--- | :--- |
+| [Inferring protein from transcript abundances using convolutional neural networks](papers/machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md) | Schwehn & Falter-Braun | 2025 | [Machine Learning](papers/machine-learning/README.md) | `Completed` |
 | [Site-specific DNA insertion into the human genome with engineered recombinases](papers/synthetic-biology/2025-fanton-engineered-recombinases.md) | Fanton et al. | 2025 | [Synthetic Biology](papers/synthetic-biology/README.md) | `Completed` |
 | [Deep learning improves prediction of CRISPR–Cpf1 guide RNA activity](papers/bioinformatics/2018-kim-deep-learning-crispr-cpf1.md) | Kim et al. | 2018 | [Bioinformatics](papers/bioinformatics/README.md) | `Completed` |
 
@@ -32,7 +33,7 @@ See the full list in [Papers archive](papers/README.md).
 | [Synthetic Biology](papers/synthetic-biology/README.md) | Engineered genetic circuits, cellular logic gates, and synthetic regulatory parts. | 1 |
 | [Bioinformatics](papers/bioinformatics/README.md) | Sequence modeling, guide RNA design algorithms, structural analysis, and analysis pipelines. | 1 |
 | [Genomics](papers/genomics/README.md) | Chromatin accessibility, epigenomics, transcriptomics, and genome-wide profiling. | 0 |
-| [Machine Learning](papers/machine-learning/README.md) | Deep learning and statistical modeling applied to biological sequences and phenotypes. | 0 |
+| [Machine Learning](papers/machine-learning/README.md) | Deep learning and statistical modeling applied to biological sequences and phenotypes. | 1 |
 
 ## Reading statistics
 
@@ -40,12 +41,12 @@ Counts below reflect the YAML metadata in `papers/`. Drafts and in-progress note
 
 | Metric | Count |
 | :--- | :---: |
-| Total papers added | 2 |
-| Completed notes | 2 |
+| Total papers added | 3 |
+| Completed notes | 3 |
 | Currently reading (`In Progress` / `Draft`) | 0 |
 | Queued (`Not Started`) | 0 |
 
-Monthly activity (`2026-11`): 2 dated entries, 2 completed.
+Monthly activity (`2026-11`): 3 dated entries, 3 completed.
 
 ## Links
 
