@@ -18,6 +18,7 @@ My reading focuses on molecular and synthetic biology, especially CRISPR-Cas9 an
 
 | Paper | Authors | Year | Field | Reading status |
 | :--- | :--- | :---: | :--- | :--- |
+| [Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases](papers/molecular-biology/2012-stuppia-mlpa-copy-number-alterations.md) | Stuppia et al. | 2012 | [Molecular Biology](papers/molecular-biology/README.md) | `Completed` |
 | [Targeted long-read nanopore sequencing as a complementary approach for detecting STRC variants and distinguishing the STRCP1 pseudogene](papers/genetics/2025-moteki-long-read-nanopore-strc.md) | Moteki, Nishio & Usami | 2025 | [Genetics](papers/genetics/README.md) | `Completed` |
 | [Inferring protein from transcript abundances using convolutional neural networks](papers/machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md) | Schwehn & Falter-Braun | 2025 | [Machine Learning](papers/machine-learning/README.md) | `Completed` |
 | [Site-specific DNA insertion into the human genome with engineered recombinases](papers/synthetic-biology/2025-fanton-engineered-recombinases.md) | Fanton et al. | 2025 | [Synthetic Biology](papers/synthetic-biology/README.md) | `Completed` |
@@ -30,7 +31,7 @@ See the full list in [Papers archive](papers/README.md).
 | Research field | Focus | Notes |
 | :--- | :--- | :---: |
 | [Genetics](papers/genetics/README.md) | Inheritance, quantitative genetics, regulatory variants, and perturbation screens. | 1 |
-| [Molecular Biology](papers/molecular-biology/README.md) | Mechanisms of DNA and RNA catalysis, CRISPR effectors, gene expression, and protein function. | 0 |
+| [Molecular Biology](papers/molecular-biology/README.md) | Mechanisms of DNA and RNA catalysis, CRISPR effectors, gene expression, and protein function. | 1 |
 | [Synthetic Biology](papers/synthetic-biology/README.md) | Engineered genetic circuits, cellular logic gates, and synthetic regulatory parts. | 1 |
 | [Bioinformatics](papers/bioinformatics/README.md) | Sequence modeling, guide RNA design algorithms, structural analysis, and analysis pipelines. | 1 |
 | [Genomics](papers/genomics/README.md) | Chromatin accessibility, epigenomics, transcriptomics, and genome-wide profiling. | 0 |
@@ -42,12 +43,12 @@ Counts below reflect the YAML metadata in `papers/`. Drafts and in-progress note
 
 | Metric | Count |
 | :--- | :---: |
-| Total papers added | 4 |
-| Completed notes | 4 |
+| Total papers added | 5 |
+| Completed notes | 5 |
 | Currently reading (`In Progress` / `Draft`) | 0 |
 | Queued (`Not Started`) | 0 |
 
-Monthly activity: `2026-12` (1 dated entry, 1 completed), `2026-11` (3 dated entries, 3 completed).
+Monthly activity: `2026-12` (2 dated entries, 2 completed), `2026-11` (3 dated entries, 3 completed).
 
 ## Links
 

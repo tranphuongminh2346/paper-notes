@@ -8,8 +8,8 @@ This archive indexes literature notes in the repository by research field and pu
 
 | Metric | Count |
 | :--- | :---: |
-| Total papers added | 4 |
-| Completed | 4 |
+| Total papers added | 5 |
+| Completed | 5 |
 | In progress | 0 |
 | Draft | 0 |
 | Not started | 0 |
@@ -19,7 +19,7 @@ This archive indexes literature notes in the repository by research field and pu
 | Research field | Paper count | Directory |
 | :--- | :---: | :--- |
 | [Genetics](genetics/README.md) | 1 | `papers/genetics/` |
-| [Molecular Biology](molecular-biology/README.md) | 0 | `papers/molecular-biology/` |
+| [Molecular Biology](molecular-biology/README.md) | 1 | `papers/molecular-biology/` |
 | [Synthetic Biology](synthetic-biology/README.md) | 1 | `papers/synthetic-biology/` |
 | [Bioinformatics](bioinformatics/README.md) | 1 | `papers/bioinformatics/` |
 | [Genomics](genomics/README.md) | 0 | `papers/genomics/` |
@@ -29,7 +29,7 @@ This archive indexes literature notes in the repository by research field and pu
 
 | Month | Dated entries | Completed |
 | :--- | :---: | :---: |
-| `2026-12` | 1 | 1 |
+| `2026-12` | 2 | 2 |
 | `2026-11` | 3 | 3 |
 
 ## Chronological index (newest first)
@@ -40,6 +40,7 @@ This archive indexes literature notes in the repository by research field and pu
 | 2025 | [Inferring protein from transcript abundances using convolutional neural networks](machine-learning/2025-schwehn-inferring-protein-from-transcript-cnn.md) | Schwehn & Falter-Braun | BioData Mining | Machine Learning | `Completed` | 2026-11-29 |
 | 2025 | [Site-specific DNA insertion into the human genome with engineered recombinases](synthetic-biology/2025-fanton-engineered-recombinases.md) | Fanton et al. | Nature Biotechnology | Synthetic Biology | `Completed` | 2026-11-28 |
 | 2018 | [Deep learning improves prediction of CRISPR–Cpf1 guide RNA activity](bioinformatics/2018-kim-deep-learning-crispr-cpf1.md) | Kim et al. | Nature Biotechnology | Bioinformatics | `Completed` | 2026-11-27 |
+| 2012 | [Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases](molecular-biology/2012-stuppia-mlpa-copy-number-alterations.md) | Stuppia et al. | International Journal of Molecular Sciences | Molecular Biology | `Completed` | 2026-12-02 |
 
 ## Browse by research field
 
@@ -49,7 +50,7 @@ This archive indexes literature notes in the repository by research field and pu
 
 ### [Molecular Biology](molecular-biology/README.md)
 
-No notes in this category yet.
+- [Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases](molecular-biology/2012-stuppia-mlpa-copy-number-alterations.md), Stuppia et al. (2012), `Completed`
 
 ### [Synthetic Biology](synthetic-biology/README.md)
 

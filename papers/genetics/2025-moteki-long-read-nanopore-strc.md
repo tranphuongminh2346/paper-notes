@@ -224,7 +224,7 @@ These are proposed research directions, not findings demonstrated in the origina
 
 ## 11. Related Papers
 
-No related paper notes linked yet.
+- [Use of the MLPA assay in the molecular diagnosis of gene copy number alterations in human genetic diseases](../molecular-biology/2012-stuppia-mlpa-copy-number-alterations.md) (Stuppia et al., 2012): explains the MLPA assay used for targeted exon-level CNV screening alongside long-read sequencing in homologous loci such as *STRC*/*STRCP1*.
 
 ## 12. Code and Reproduction
 
